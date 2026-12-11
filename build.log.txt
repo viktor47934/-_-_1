@@ -1,0 +1,218 @@
+[0/1] Re-running CMake...
+-- Configuring done (12.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: C:/Users/Dasha/CUDA/work1_project/build
+[1/4] Building CUDA object CMakeFiles\tests.dir\tests\tests.cu.obj
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-port.h(1012): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string pattern_;
+                ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-port.h(1022): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string full_pattern_;  
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-port.h(1309): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::mutex mu_;
+               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-port.h(1310): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::condition_variable cv_;
+                            ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-message.h(223): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr< ::std::stringstream> ss_;
+                                                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-assertion-result.h(231): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::unique_ptr< ::std::string> message_;
+                                    ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-filepath.h(223): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string pathname_;
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-internal.h(165): warning #1388-D: base class dllexport/dllimport specification differs from that of the derived class
+      : public ::std::runtime_error {
+               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-internal.h(622): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    RegisteredTestsMap registered_tests_;
+                       ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-test-part.h(120): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string file_name_;
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-test-part.h(124): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string summary_;  
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-test-part.h(125): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string message_;  
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-test-part.h(149): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<TestPartResult> array_;
+                                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(342): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr<::testing::internal::GTestFlagSaver> gtest_flag_saver_;
+                                                               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(512): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<TestPartResult> test_part_results_;
+                                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(514): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<TestProperty> test_properties_;
+                              ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(648): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::string test_suite_name_;  
+                      ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(649): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::string name_;             
+                      ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(652): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr<const ::std::string> type_param_;
+                                               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(655): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr<const ::std::string> value_param_;
+                                               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(656): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    internal::CodeLocation location_;
+                           ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(854): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string name_;
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(857): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr<const ::std::string> type_param_;
+                                               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(860): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<TestInfo*> test_info_list_;
+                           ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(864): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<int> test_indices_;
+                     ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-port.h(1012): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string pattern_;
+                ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-port.h(1022): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string full_pattern_;  
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-port.h(1309): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::mutex mu_;
+               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-port.h(1310): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::condition_variable cv_;
+                            ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-message.h(223): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr< ::std::stringstream> ss_;
+                                                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-assertion-result.h(231): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::unique_ptr< ::std::string> message_;
+                                    ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-filepath.h(223): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string pathname_;
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-internal.h(165): warning #1388-D: base class dllexport/dllimport specification differs from that of the derived class
+      : public ::std::runtime_error {
+               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/internal/gtest-internal.h(622): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    RegisteredTestsMap registered_tests_;
+                       ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-test-part.h(120): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string file_name_;
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-test-part.h(124): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string summary_;  
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-test-part.h(125): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string message_;  
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest-test-part.h(149): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<TestPartResult> array_;
+                                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(342): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr<::testing::internal::GTestFlagSaver> gtest_flag_saver_;
+                                                               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(512): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<TestPartResult> test_part_results_;
+                                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(514): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<TestProperty> test_properties_;
+                              ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(648): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::string test_suite_name_;  
+                      ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(649): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::string name_;             
+                      ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(652): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr<const ::std::string> type_param_;
+                                               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(655): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr<const ::std::string> value_param_;
+                                               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(656): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    internal::CodeLocation location_;
+                           ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(854): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::string name_;
+                ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(857): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    const std::unique_ptr<const ::std::string> type_param_;
+                                               ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(860): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<TestInfo*> test_info_list_;
+                           ^
+
+C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/include\gtest/gtest.h(864): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+    std::vector<int> test_indices_;
+                     ^
+
+tests.cu
+[2/4] Linking CUDA executable tests.exe
+C:\Users\Dasha\CUDA\vcpkg\installed\x64-windows\bin\gtest.dll -> C:\Users\Dasha\CUDA\work1_project\build\gtest.dll done
+[3/4] Linking CUDA executable bench.exe
+FAILED: [code=4294967295] bench.exe 
+C:\WINDOWS\system32\cmd.exe /C "cd . && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E vs_link_exe --intdir=CMakeFiles\bench.dir --rc=C:\PROGRA~2\WI3CF2~1\10\bin\100261~1.0\x64\rc.exe --mt=C:\PROGRA~2\WI3CF2~1\10\bin\100261~1.0\x64\mt.exe --manifests  -- C:\PROGRA~1\MIB055~1\18\COMMUN~1\VC\Tools\MSVC\1451~1.362\bin\Hostx64\x64\link.exe /nologo CMakeFiles\bench.dir\benchmarks\bench.cu.obj  /out:bench.exe /implib:bench.lib /pdb:bench.pdb /version:0.0 /machine:x64 /INCREMENTAL:NO  C:\Users\Dasha\CUDA\vcpkg\installed\x64-windows\lib\benchmark_main.lib  "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.5\lib\x64\cudart.lib"  C:\Users\Dasha\CUDA\vcpkg\installed\x64-windows\lib\benchmark.lib  cudadevrt.lib  cudart.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib -LIBPATH:"C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/lib/x64" && C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\Dasha\CUDA\work1_project\build && C:\Users\Dasha\CUDA\vcpkg\vcpkg.exe z-applocal --target-binary=C:/Users/Dasha/CUDA/work1_project/build/bench.exe --installed-bin-dir=C:/Users/Dasha/CUDA/vcpkg/installed/x64-windows/bin""
+LINK: command "C:\PROGRA~1\MIB055~1\18\COMMUN~1\VC\Tools\MSVC\1451~1.362\bin\Hostx64\x64\link.exe /nologo CMakeFiles\bench.dir\benchmarks\bench.cu.obj /out:bench.exe /implib:bench.lib /pdb:bench.pdb /version:0.0 /machine:x64 /INCREMENTAL:NO C:\Users\Dasha\CUDA\vcpkg\installed\x64-windows\lib\benchmark_main.lib C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.5\lib\x64\cudart.lib C:\Users\Dasha\CUDA\vcpkg\installed\x64-windows\lib\benchmark.lib cudadevrt.lib cudart.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib -LIBPATH:C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/lib/x64 /MANIFEST:EMBED,ID=1" failed (exit code 1561) with the following output:
+LINK : fatal error LNK1561: точка входа должна быть определена
+ninja: build stopped: subcommand failed.
