@@ -1,0 +1,13 @@
+build/
+.vs/
+.vscode/
+__pycache__/
+*.exe
+*.obj
+*.dll
+*.pdb
+*.lib
+*.log
+build_log.txt
+CMakeCache.txt
+CMakeFiles/
